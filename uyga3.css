@@ -1,0 +1,26 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+body{
+    background-color:cornflowerblue;
+}
+.hammasi{
+    display: flex;
+    padding: 15px 100px;
+    margin: 50px auto;
+    flex-wrap: wrap;
+    gap: 25px;
+}
+.hammasi .it-sohasi, .hammasi .foodts, .hammasi .M5-Bmw{
+  width: 300px;
+  height: 450px;
+    background-color:white;
+    margin: auto;
+    border-radius: 15px;
+}
+
+span{
+    border-radius: 7px;
+}
